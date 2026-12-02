@@ -1,4 +1,4 @@
-; LED LD0 PORT 11
+; LED LD0 PORT 11 / RC0 ANC0
     
 PROCESSOR 18F25K40
 #include <xc.inc>
@@ -26,7 +26,9 @@ goto Low_ISR
 org 0x100   
 
 init:
-    ; Initialisation    
+    ; Initialisation
+    bcf TRISC, 0 ; PORTC0 est une sortie
+    bsf LATC, 0 ; Mise à l'état haut de PORTC0
     goto loop
 
 loop:
