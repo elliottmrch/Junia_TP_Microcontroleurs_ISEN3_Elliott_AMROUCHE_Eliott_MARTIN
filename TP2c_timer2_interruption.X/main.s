@@ -1,4 +1,8 @@
-; CMD_MATRIX PIN 26 / RB5 ANB5 
+; CMD_MATRIX PIN 26 / RB5 ANB5
+   
+; Cette fois, nous observons, une variation de période bien plus faible, voir nul.
+; Cela est du à l'utilisation d'interuuption, qui nous permet de nous détacher
+; de la dépendence du temps d'execution de la loop.
 
 PROCESSOR 18F25K40
 #include <xc.inc>
