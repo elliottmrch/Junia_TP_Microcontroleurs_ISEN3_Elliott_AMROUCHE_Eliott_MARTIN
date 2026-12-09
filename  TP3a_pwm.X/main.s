@@ -1,5 +1,7 @@
 PROCESSOR 18F25K40
 #include <xc.inc>
+    
+;pour pouvoir recommit avec le bon message
 
 ; Configuration ================================================================
 config FEXTOSC = OFF           ; Pas de source d'horloge externe
